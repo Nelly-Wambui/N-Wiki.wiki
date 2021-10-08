@@ -1,0 +1,1 @@
+[MEDICALLY NECESSARY CONTACT LENSES](https://www.longislandvisioncare.com/contact-lenses/medically-necessary-contact-lenses/)
